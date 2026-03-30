@@ -3,7 +3,7 @@
 ================================= */
 
 :root {
-  --primary: #25343F;
+  --primary: #000000;
   --secondary: #EAEFEF;
   --tertiary: #BFC9D1;
   --cta: #FF9B51;
@@ -48,7 +48,7 @@ body {
   top: 0;
   width: 100%;
   background-color: var(--primary);
-  padding: 14px 16px;
+  padding: 8px 16px;
   z-index: 1000;
 }
 
@@ -71,10 +71,10 @@ body {
 }
 
 .logo-img {
-  height: 36px;
+  height: 50px;
   width: auto;
   display: block;
-  border-radius: 50%;
+ 
 }
 
 /* CTA Button */
